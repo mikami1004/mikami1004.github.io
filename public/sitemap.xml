@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
@@ -15,14 +14,15 @@
     <loc>http://localhost:1313/posts/how-to-use/</loc>
     <lastmod>2026-06-08T09:10:29+09:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/about/</loc>
-    <lastmod>2026-06-07T21:58:19+09:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/posts/my-first-post/</loc>
     <lastmod>2026-06-07T19:25:07+09:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
   </url><url>
+    <loc>http://localhost:1313/projects/</loc>
+  </url><url>
     <loc>http://localhost:1313/tags/</loc>
+  </url><url>
+    <loc>http://localhost:1313/about/</loc>
   </url>
 </urlset>

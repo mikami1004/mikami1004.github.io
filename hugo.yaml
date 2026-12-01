@@ -17,12 +17,15 @@ menus:
     - name: blog
       pageRef: /posts
       weight: 2
+    - name: Projects
+      pageRef: /projects
+      weight: 3
 
 params:
   profileMode:
     enabled: true
     title: "I'm Rito"
-    subtitle: "Hi. My name is Rito.  I'm Shizuoka Univ. student."
+    subtitle: "Computer Science Student at Shizuoka University"
     imageUrl: "/images/profile.jpg"
     imageWidth: 200
     imageHeight: 200
